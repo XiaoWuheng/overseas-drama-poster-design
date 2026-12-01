@@ -1,4 +1,4 @@
 interface:
-  display_name: "观影-海外短剧海报设计"
-  short_description: "先核对剧本与角色，以主角为核心独立构思性格鲜明、风格有差异的海外短剧海报"
-  default_prompt: "使用 $overseas-drama-poster-design，先核对已有资料和缺项，以主角为绝对视觉核心独立构思，再参考具体设计机制，完成性格鲜明、风格有实质差异的短剧海报。"
+  display_name: "海外短剧海报设计"
+  short_description: "根据剧情与角色素材设计海外短剧海报"
+  default_prompt: "使用 $overseas-drama-poster-design，根据剧情、角色和画幅要求设计短剧海报。"
