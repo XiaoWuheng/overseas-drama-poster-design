@@ -6,8 +6,8 @@ The skill helps develop and review independent drama posters from a story, chara
 
 ## Get started
 
-Copy [`skills/overseas-drama-poster-design`](skills/overseas-drama-poster-design) into your Codex skills directory, then invoke `$overseas-drama-poster-design` and provide the story, character references, aspect ratios and text requirements. Back up an existing skill with the same name before replacing it.
+Copy [`skills/overseas-drama-poster-design`](skills/overseas-drama-poster-design) into your Codex skills directory, then invoke `$overseas-drama-poster-design` and provide the story, character references, aspect ratios and text requirements. If you have an edition with the same name, back it up and check which skill path Codex loads.
 
-The community edition contains the skill entry and its interface metadata. It does not include the private research library or project images. Review every output for identity, anatomy, composition and accurate title text.
+The community edition contains the skill entry and its interface metadata. Check identity, anatomy, composition, title text and output dimensions. If image tools or required identity references are unavailable, continue with concepts or review. Count only images that pass the brief's requirements as finished posters.
 
 [中文版](README.md) · [MIT License](LICENSE)
